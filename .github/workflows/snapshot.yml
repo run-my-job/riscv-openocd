@@ -2,16 +2,12 @@
 
 # Copyright (C) 2020 by Tarek BOUCHKATI <tarek.bouchkati@gmail.com>
 
-on:
-  push:
-    branches:
-      - riscv
-
+on: push
 name: OpenOCD Snapshot
 
 jobs:
   package:
-    runs-on: [ubuntu-20.04]
+    runs-on: puzl-ubuntu-latest
     env:
       DL_DIR: ../downloads
       BUILD_DIR: ../build
